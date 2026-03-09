@@ -1,0 +1,12 @@
+
+{
+  "pdf_url": "https://mashiraeustorage.blob.core.windows.net/pdf-jobs/Account%20Balance.pdf?sp=r&st=2026-02-27T06:45:53Z&se=2026-02-27T17:00:53Z&spr=https&sv=2024-11-04&sr=b&sig=NT2igyJqp6uR6qSf9zOZR5a3qJTJL6YkfewmHZVSoHk%3D",
+  "extraction_type": 2,
+  "schema": {
+    "invoices": "array",
+    "invoices[].invoice_number": "string",
+    "invoices[].invoice_date": "string",
+    "invoices[].debit_amount": "number",
+    "total_amount": "number"
+  }
+}

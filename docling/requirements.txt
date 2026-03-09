@@ -1,0 +1,35 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# PyTorch CPU
+torch
+torchvision
+
+# Transformers stack
+transformers
+tokenizers
+huggingface-hub
+safetensors
+accelerate
+
+# Docling
+docling
+docling-core
+docling-parse
+
+# OCR
+rapidocr-onnxruntime
+opencv-python-headless
+
+# PDF
+pypdfium2
+PyMuPDF
+
+# Utils
+numpy
+aiohttp
+pydantic
+
+# Web
+fastapi
+uvicorn
+python-multipart

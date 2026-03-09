@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Azure
+local.settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
